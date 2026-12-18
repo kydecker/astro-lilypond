@@ -186,7 +186,7 @@ importers:
   .:
     devDependencies:
       '@biomejs/biome':
-        specifier: ^2.6.10
+        specifier: ^2.6.11
         version: 2.6.11
       '@changesets/cli':
         specifier: ^3.2.0
@@ -281,7 +281,7 @@ importers:
         specifier: ^11.0.5
         version: 11.0.5
       vite:
-        specifier: ^8.4.2
+        specifier: ^8.4.3
         version: 8.4.3(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)
       vitest:
         specifier: ^5.1.2
