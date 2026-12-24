@@ -272,8 +272,8 @@ importers:
         specifier: ^7.5.2
         version: 7.5.2(@astrojs/markdown-remark@7.4.0(supports-color@10.2.2))(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)
       satteri:
-        specifier: ^0.11.7
-        version: 0.11.7
+        specifier: ^0.10.5
+        version: 0.10.5
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
