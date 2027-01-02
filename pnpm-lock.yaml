@@ -210,7 +210,7 @@ importers:
         specifier: ^0.43.4
         version: 0.43.4(@astrojs/markdown-remark@7.4.0(supports-color@10.2.2))(astro@7.5.5(@astrojs/markdown-remark@7.4.0(supports-color@10.2.2))(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))(supports-color@10.2.2)(typescript@7.1.2)
       astro:
-        specifier: ^7.5.3
+        specifier: ^7.5.4
         version: 7.5.5(@astrojs/markdown-remark@7.4.0(supports-color@10.2.2))(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)
       astro-embed:
         specifier: ^0.14.0
@@ -234,7 +234,7 @@ importers:
         specifier: ^8.2.1
         version: 8.2.1(@astrojs/markdown-remark@7.4.0(supports-color@10.2.2))(@astrojs/markdown-satteri@0.5.1)(astro@7.5.5(@astrojs/markdown-remark@7.4.0(supports-color@10.2.2))(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))
       astro:
-        specifier: ^7.5.3
+        specifier: ^7.5.4
         version: 7.5.5(@astrojs/markdown-remark@7.4.0(supports-color@10.2.2))(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)
       astro-lilypond:
         specifier: workspace:*
@@ -269,7 +269,7 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)
       astro:
-        specifier: ^7.5.3
+        specifier: ^7.5.4
         version: 7.5.5(@astrojs/markdown-remark@7.4.0(supports-color@10.2.2))(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)
       satteri:
         specifier: ^0.12.0

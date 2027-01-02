@@ -18,7 +18,7 @@
 	"dependencies": {
 		"@astrojs/cloudflare": "^14.4.11",
 		"@astrojs/starlight": "^0.43.4",
-		"astro": "^7.5.3",
+		"astro": "^7.5.4",
 		"astro-embed": "^0.14.0",
 		"astro-lilypond": "workspace:*",
 		"starlight-theme-flexoki": "^0.3.0",
